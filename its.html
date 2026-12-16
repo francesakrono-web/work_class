@@ -10,6 +10,8 @@
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 
+    <script src="script.js"></script>
+
 </head>
 
 <body>
@@ -113,7 +115,7 @@
 
                     <div class="product-bottom">
                         <span class="price">GH₵ 3,500</span>
-                        <a href="#newsletter" class="view-btn">Interested</a>
+                        <a href="#newsletter" class="view-btn interest-btn">Interested</a>
                     </div>
                 </div>
             </div>
@@ -129,7 +131,7 @@
 
                     <div class="product-bottom">
                         <span class="price">GH₵ 180</span>
-                        <a href="#newsletter" class="view-btn">Interested</a>
+                        <a href="#newsletter" class="view-btn interest-btn">Interested</a>
                     </div>
                 </div>
             </div>
@@ -145,7 +147,7 @@
 
                     <div class="product-bottom">
                         <span class="price">GH₵ 250</span>
-                        <a href="#newsletter" class="view-btn">Interested</a>
+                        <a href="#newsletter" class="view-btn interest-btn">Interested</a>
                     </div>
                 </div>
             </div>
@@ -161,7 +163,7 @@
 
                     <div class="product-bottom">
                         <span class="price">GH₵ 80</span>
-                        <a href="#newsletter" class="view-btn">Interested</a>
+                        <a href="#newsletter" class="view-btn interest-btn">Interested</a>
                     </div>
                 </div>
             </div>
@@ -177,7 +179,7 @@
 
                     <div class="product-bottom">
                         <span class="price">GH₵ 120</span>
-                        <a href="#newsletter" class="view-btn">Interested</a>
+                        <a href="#newsletter" class="view-btn interest-btn">Interested</a>
                     </div>
                 </div>
             </div>
@@ -193,7 +195,7 @@
 
                     <div class="product-bottom">
                         <span class="price">GH₵ 90</span>
-                        <a href="#newsletter" class="view-btn">Interested</a>
+                        <a href="#newsletter" class="view-btn interest-btn">Interested</a>
                     </div>
                 </div>
             </div>
@@ -299,8 +301,9 @@
             new items and community activities.
         </p>
 
-        <form action="#" method="get">
+        <form id="newsletter-form" action="#" method="get">
             <input
+                id="newsletter-email"
                 type="email"
                 placeholder="Enter your email address"
                 required
@@ -308,6 +311,8 @@
 
             <button type="submit">Join us →</button>
         </form>
+
+        <p id="newsletter-message" class="form-message" aria-live="polite"></p>
 
     </section>
 
@@ -343,7 +348,7 @@
         </div>
 
         <div class="copyright">
-            © 2026 RELOOP. Give things a second life.
+            © <span id="current-year">2026</span> RELOOP. Give things a second life.
         </div>
 
     </footer>
