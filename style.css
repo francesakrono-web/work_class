@@ -403,6 +403,7 @@
 
         .newsletter form {
             display: flex;
+            flex-wrap: wrap;
             max-width: 470px;
             margin: auto;
             gap: 10px;
